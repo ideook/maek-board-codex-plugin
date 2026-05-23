@@ -1,0 +1,20 @@
+{
+  "name": "maek-board",
+  "interface": {
+    "displayName": "MAEK Board"
+  },
+  "plugins": [
+    {
+      "name": "maek-board",
+      "source": {
+        "source": "local",
+        "path": "./plugins/maek-board"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

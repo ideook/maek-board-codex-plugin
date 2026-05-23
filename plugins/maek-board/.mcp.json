@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "maek-board": {
+      "url": "https://api.board.maek.app/api/mcp",
+      "oauth_resource": "https://api.board.maek.app/api/mcp",
+      "scopes": [
+        "project:read",
+        "task:read"
+      ],
+      "note": "Remote HTTP MCP server. Codex detects the current workspace Git repository URL and passes it to the repo-scoped MAEK Board tools."
+    }
+  }
+}

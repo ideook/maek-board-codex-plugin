@@ -1,0 +1,42 @@
+{
+  "name": "maek-board",
+  "version": "0.1.0",
+  "description": "Codex plugin for reading MAEK Board tasks through authenticated HTTP MCP.",
+  "author": {
+    "name": "ideook",
+    "email": "dev@ideook.local",
+    "url": "https://github.com/ideook"
+  },
+  "homepage": "https://board.maek.app/",
+  "repository": "https://github.com/ideook/maek-board-codex-plugin",
+  "license": "MIT",
+  "keywords": [
+    "maek-board",
+    "maek",
+    "codex",
+    "mcp",
+    "http-mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "MAEK Board",
+    "shortDescription": "Read MAEK Board tasks for the current repository.",
+    "longDescription": "Provides an authenticated HTTP MCP connection to MAEK Board. In a Codex workspace, Codex detects the current Git repository URL and passes it to MAEK Board MCP tools to find the matching project and list its tasks.",
+    "developerName": "MAEK",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "MCP"
+    ],
+    "websiteURL": "https://board.maek.app/",
+    "privacyPolicyURL": "https://board.maek.app/help/privacy",
+    "termsOfServiceURL": "https://board.maek.app/help/terms",
+    "defaultPrompt": [
+      "List MAEK Board tasks for this repo.",
+      "Find this repo in MAEK Board.",
+      "Show my board tasks here."
+    ],
+    "brandColor": "#0F766E"
+  }
+}
